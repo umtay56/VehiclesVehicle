@@ -1,0 +1,59 @@
+{
+  "final": "HistGradientBoosting, full set",
+  "params": {
+    "Decision tree": {
+      "min_samples_leaf": 40,
+      "max_depth": 12
+    },
+    "HistGradientBoosting": {
+      "min_samples_leaf": 10,
+      "max_leaf_nodes": 31,
+      "max_iter": 800,
+      "max_features": 0.5,
+      "learning_rate": 0.08,
+      "l2_regularization": 5
+    }
+  },
+  "selected": [
+    "age",
+    "age_sq",
+    "odometer",
+    "miles_per_year",
+    "cylinders_n",
+    "condition_rank",
+    "lat",
+    "long",
+    "image_count",
+    "missingindicator_odometer",
+    "missingindicator_miles_per_year",
+    "missingindicator_cylinders_n",
+    "missingindicator_condition_rank",
+    "has_vin",
+    "manufacturer_missing",
+    "manufacturer_nissan",
+    "manufacturer_ram",
+    "fuel_diesel",
+    "fuel_electric",
+    "fuel_gas",
+    "fuel_other",
+    "title_status_missing",
+    "transmission_automatic",
+    "transmission_other",
+    "drive_4wd",
+    "drive_fwd",
+    "drive_missing",
+    "type_missing",
+    "type_pickup",
+    "type_sedan",
+    "type_suv",
+    "type_truck",
+    "paint_color_white",
+    "state_ca",
+    "state_co",
+    "state_or",
+    "state_wa",
+    "seller_type_dealer",
+    "seller_type_owner",
+    "model"
+  ]
+}

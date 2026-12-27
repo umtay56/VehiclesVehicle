@@ -1,0 +1,10 @@
+# raw data is about 1.1 GB and holds phone numbers: download it from Kaggle (see README)
+vehicles.csv
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+~$*
+# rehearsal notes, not a deliverable
+Video_Konusma_Metni.pdf
+*.zip
+teslim/

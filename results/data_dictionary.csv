@@ -1,0 +1,42 @@
+name,description,type,unit / categories,% missing,role
+id,Craigslist listing number,text,-,0.0,identifier
+url,Address of the listing,text,-,0.0,excluded: identifier
+region,Craigslist region,categorical,400 regions,0.0,excluded: redundant with lat/long and state
+region_url,Address of the region page,text,-,0.0,excluded: identifier
+price,Asking price,numeric,USD,0.0,target
+year,Model year,numeric,year,0.0,"feature (as age, age_sq)"
+manufacturer,Make,categorical,42 makes,3.7,feature
+model,Model name typed by the seller,categorical,"about 28,000 spellings",1.1,feature (target-encoded)
+condition,Condition stated by the seller,ordinal,salvage < fair < good < excellent < like new < new,45.9,feature (rank 0-5)
+cylinders,Number of cylinders,ordinal,"3-12, other",27.1,feature (number)
+fuel,Fuel type,categorical,"gas, diesel, hybrid, electric, other",0.4,feature
+odometer,Distance driven,numeric,miles,1.4,feature (also miles_per_year)
+title_status,Legal title status,categorical,"clean, rebuilt, salvage, lien, missing, parts only",2.3,feature
+transmission,Transmission,categorical,"automatic, manual, other",0.5,feature
+VIN,Vehicle identification number,text,17 characters,41.0,identifier: de-duplication and has_vin only
+drive,Driven wheels,categorical,"4wd, fwd, rwd",23.8,feature
+size,Vehicle size,categorical,-,100.0,excluded: (almost) entirely missing
+type,Body type,categorical,13 types,5.4,feature
+paint_color,Colour,categorical,12 colours,25.3,feature
+image_url,First photo,text,-,1.2,excluded: identifier
+description,Free text of the listing,text,-,0.0,excluded: LEAKS THE TARGET (price in the text) and holds phone numbers
+county,County,categorical,-,100.0,excluded: entirely missing
+state,State of the Craigslist site,categorical,51 codes,0.0,feature
+lat,Latitude,numeric,degrees,0.1,feature
+long,Longitude,numeric,degrees,0.1,feature
+posting_date,Time of posting,date,29 Sep - 2 Nov 2026,0.0,excluded: only five weeks; used to keep the newest copy
+seller_type,Dealer or private owner,categorical,"dealer, owner",0.0,feature
+title,Headline of the listing,text,-,0.0,"excluded: free text, may state the price"
+updated_date,Time of last update,date,-,60.8,excluded: mostly missing
+address_street,Street address,text,-,47.0,excluded: personal/location detail
+address_city,City,categorical,-,4.9,excluded: redundant with lat/long
+address_state,State in the address,categorical,-,4.9,excluded: redundant with state
+address_postal_code,Postal code,text,-,4.9,excluded: redundant with lat/long
+address_country,Country,categorical,"US, CA",4.9,excluded: almost constant
+image_count,Number of photos,numeric,count,0.0,feature
+image_urls,All photo addresses,text,-,1.2,excluded: identifier
+delivery_available,Seller offers delivery,binary,0/1,0.0,feature
+odometer_broken,Odometer reported broken,binary,0/1,0.0,feature
+odometer_rolled_over,Odometer reported rolled over,binary,0/1,0.0,feature
+monthly_payment,Advertised monthly payment,numeric,USD per month,98.0,excluded: LEAKS THE TARGET (derived from the price)
+other_attributes,Other attributes,text,-,98.7,excluded: almost entirely missing

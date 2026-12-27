@@ -1,0 +1,7 @@
+step,rows,removed
+raw listings,295451,0
+"price within $500-$150,000",282118,13333
+model year 1985-2027,272731,9387
+one listing per VIN,192648,80083
+same year + odometer + make + model,165187,27461
+no odometer: same year + price + make + model + state,163715,1472

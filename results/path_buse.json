@@ -1,0 +1,49 @@
+{
+  "final": "Random forest, full set",
+  "params": {
+    "Ridge": {
+      "alpha": 297.63514416313194
+    },
+    "k-NN": {
+      "weights": "distance",
+      "p": 1,
+      "n_neighbors": 8
+    },
+    "Random forest": {
+      "min_samples_leaf": 1,
+      "max_features": 0.2
+    },
+    "Bagging": {
+      "max_samples": 0.7,
+      "max_features": 0.8,
+      "min_samples_leaf": 3
+    }
+  },
+  "selected": [
+    "age",
+    "age_sq",
+    "odometer",
+    "miles_per_year",
+    "cylinders_n",
+    "condition_rank",
+    "lat",
+    "long",
+    "image_count",
+    "missingindicator_cylinders_n",
+    "has_vin",
+    "manufacturer_toyota",
+    "fuel_diesel",
+    "fuel_gas",
+    "title_status_clean",
+    "transmission_automatic",
+    "drive_4wd",
+    "drive_fwd",
+    "drive_missing",
+    "drive_rwd",
+    "type_sedan",
+    "type_suv",
+    "paint_color_missing",
+    "seller_type_dealer",
+    "model"
+  ]
+}
